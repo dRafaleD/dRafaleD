@@ -7,7 +7,7 @@ PROJECTS = [
     ("banshee", "01", "OFFLINE ANALYSIS", "Banshee", ["Inspect files. Decode suspicious values.", "Extract IOCs and preserve evidence.", "Local analysis, pipe-friendly workflow."], "RUST / YARA / ALPHA", '<path d="M12 7h19l8 8v31H12Z M31 7v9h8 M19 26h13 M19 33h13"/>'),
     ("asphdex", "02", "STATIC MALWARE TRIAGE", "AsphDex", ["PE/ELF inspection and YARA matches.", "Strings, entropy, explainable reports.", "Without intentionally running samples."], "ELECTRON / JAVASCRIPT / RUST / YARA", '<path d="m25 6 17 7v13c0 12-17 22-17 22S8 38 8 26V13Z M16 26l6 6 13-15"/>'),
     ("fhnix", "03", "EMAIL SECURITY", "FhniX", ["Explainable phishing email triage.", "Local scoring and optional classifier.", "Read-only IMAP. Links stay defanged."], "PYTHON / DESKTOP & CLI", '<rect x="6" y="12" width="39" height="28" rx="4"/><path d="m8 15 17 13 18-13 M8 38l12-12 M43 38 31 26"/>'),
-    ("trackher", "04", "DIGITAL FOOTPRINT", "The-Trackher", ["OSINT for your own online accounts.", "Breach exposure and privacy checks.", "Local trace cleanup with dry-run."], "PYTHON / PRIVACY & OSINT", '<circle cx="23" cy="23" r="15"/><circle cx="23" cy="23" r="6"/><path d="m34 34 12 12 M23 3v8 M3 23h8"/>'),
+    ("mesa", "04", "DIGITAL FOOTPRINT", "Mesa", ["OSINT for your own online accounts.", "Breach exposure and privacy checks.", "Local trace cleanup with dry-run."], "PYTHON / PRIVACY & OSINT", '<circle cx="23" cy="23" r="15"/><circle cx="23" cy="23" r="6"/><path d="m34 34 12 12 M23 3v8 M3 23h8"/>'),
 ]
 
 for slug, number, category, title, lines, stack, icon in PROJECTS:

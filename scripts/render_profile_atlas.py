@@ -77,7 +77,7 @@ projects = [
  (40, 183, "01", "Banshee", "OFFLINE ANALYSIS", ["Decode values. Inspect files.", "Extract IOCs. Preserve evidence."], "RUST / YARA / ALPHA", 'M7 3h19l9 9v31H7Z M26 3v10h9 M14 23h14 M14 30h14'),
  (630, 183, "02", "AsphDex", "STATIC MALWARE TRIAGE", ["PE/ELF inspection. YARA matches.", "Explain findings. No execution."], "ELECTRON / JS / RUST / YARA", 'm22 2 17 7v13c0 12-17 23-17 23S5 34 5 22V9Z M13 23l7 7 12-16'),
  (40, 441, "03", "FhniX", "EMAIL SECURITY", ["Explainable phishing triage.", "Local scoring. Read-only IMAP."], "PYTHON / DESKTOP & CLI", 'M3 10h39v29H3Z m1 2 19 14 18-14 M4 38l13-14 M41 38 28 24'),
- (630, 441, "04", "The-Trackher", "DIGITAL FOOTPRINT", ["OSINT for your own accounts.", "Breach exposure. Privacy checks."], "PYTHON / PRIVACY & OSINT", 'M23 3v8 M3 23h8 M34 34l12 12 M38 23a15 15 0 1 0-30 0 15 15 0 0 0 30 0 M29 23a6 6 0 1 0-12 0 6 6 0 0 0 12 0'),
+ (630, 441, "04", "Mesa", "DIGITAL FOOTPRINT", ["OSINT for your own accounts.", "Breach exposure. Privacy checks."], "PYTHON / PRIVACY & OSINT", 'M23 3v8 M3 23h8 M34 34l12 12 M38 23a15 15 0 1 0-30 0 15 15 0 0 0 30 0 M29 23a6 6 0 1 0-12 0 6 6 0 0 0 12 0'),
 ]
 for x, y, n, name, category, lines, stack, icon in projects:
     body += f'<path d="M{x+1} {y+47}v32" stroke="#39ff88" stroke-width="2" stroke-linecap="round"/>'
@@ -92,7 +92,7 @@ body += text(40, 677, "INSPECT", 11, "#76b98c", 'class="mono"')+text(426, 677, "
 for old, new in {"#a5b9ac":"#d7ffe3", "#b7f34a":"#39ff88", "#e6ffed":"#39ff88", "#e7ffef":"#d7ffe3", "#7fa38a":"#86b697", "#79ad8b":"#86b697", "#76b98c":"#86b697", "#e0ffeb":"#d7ffe3", "#75a386":"#86b697"}.items():
     body = body.replace(old, new)
 body += "<style>text{font-family:'Cascadia Mono','Cascadia Code',Consolas,Menlo,'DejaVu Sans Mono',monospace}</style>"
-galaxy = canvas(704, "Research atlas — neon galaxy", "Four local security projects connected by flowing signals around a neon-green evidence core. Banshee, AsphDex, FhniX and The-Trackher.", body)
+galaxy = canvas(704, "Research atlas — neon galaxy", "Four local security projects connected by flowing signals around a neon-green evidence core. Banshee, AsphDex, FhniX and Mesa.", body)
 galaxy = galaxy.replace('rx="20" fill="#070b09"', 'rx="16" fill="#000"')
 (ASSETS / "research-atlas-galaxy.svg").write_text(galaxy, encoding="utf-8")
 

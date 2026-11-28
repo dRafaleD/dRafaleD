@@ -263,7 +263,7 @@ def projects():
         ('01', 'Banshee', 'Offline security analysis & evidence bundles', 'Decode artifacts, inspect PE/ELF, preserve findings.', 'RUST · OFFLINE ANALYSIS'),
         ('02', 'AsphDex', 'Static PE / ELF malware triage', 'Strings, entropy, YARA & IOC extraction — no execution.', 'JS / RUST · BINARY TRIAGE'),
         ('03', 'FhniX', 'Explainable phishing email triage', 'Desktop GUI, folder reports, IMAP scans & local ML.', 'PYTHON · EMAIL SECURITY'),
-        ('04', 'The-Trackher', 'Digital footprint & own-account OSINT', 'Inspect exposed data and reduce privacy surface.', 'PYTHON · OSINT / PRIVACY'),
+        ('04', 'Mesa', 'Digital footprint & own-account OSINT', 'Inspect exposed data and reduce privacy surface.', 'PYTHON · OSINT / PRIVACY'),
         ('05', 'sentinel-security', 'Linux MACB timeline forensic scanner', 'Live filesystem & TSK disk image artifact timelines.', 'RUST · LINUX FORENSICS'),
         ('06', 'flowscope', 'Offline PCAP / PCAPNG traffic analyzer', 'DNS, HTTP, TLS fingerprints, scan & beacon heuristics.', 'PYTHON · NETWORK TRIAGE'),
     ]

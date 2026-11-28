@@ -163,7 +163,7 @@ PROJECTS = [
     ('flowscope','flowscope','NETWORK FORENSICS','Follow traffic in offline captures.','~',PHOSPHOR),
     ('sentinel','sentinel-security','LINUX FORENSICS','Rebuild filesystem timelines.','t+',LIME),
     ('fhnix','FhniX','EMAIL TRIAGE','Inspect suspicious mail and its signals.','@',LIME),
-    ('trackher','The-Trackher','ACCOUNT PRIVACY','Review your own digital footprint.','id',PHOSPHOR),
+    ('mesa','Mesa','ACCOUNT PRIVACY','Review your own digital footprint.','id',PHOSPHOR),
 ]
 
 
@@ -174,7 +174,7 @@ ICONS = {
     'flowscope': ('00000000','00100000','00100010','01010010','11010111','00010100','00001000','00000000'),
     'sentinel': ('01111110','01000010','00100100','00011000','00011000','00111100','01111110','01111110'),
     'fhnix': ('00000000','11111111','11000011','10100101','10011001','10000001','11111111','00000000'),
-    'trackher': ('00111100','01000010','10011001','10100101','10110101','10100101','01001010','00110000'),
+    'mesa': ('00111100','01000010','10011001','10100101','10110101','10100101','01001010','00110000'),
 }
 
 
@@ -197,7 +197,7 @@ def cards():
             'flowscope': ('DNS', 'TCP', 'TLS'),
             'sentinel': ('MTIME', 'CTIME', 'ATIME'),
             'fhnix': ('FROM', 'LINK', 'SCORE'),
-            'trackher': ('ID', 'ALIAS', 'MATCH'),
+            'mesa': ('ID', 'ALIAS', 'MATCH'),
         }
         for i in range(18):
             frame = im.copy()
